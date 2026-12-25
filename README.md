@@ -84,11 +84,6 @@ authentication was refused.
 Configured AWS Lightsail IPv4 firewall rules to restrict
 inbound traffic to the required TCP ports.
 
-| Port | Service |
-|---|---|
-| 22 | SSH |
-| 80 | HTTP |
-| 443 | HTTPS |
 
 Access was restricted to a specific public IP address,
 with Lightsail browser SSH also permitted.
@@ -97,29 +92,10 @@ with Lightsail browser SSH also permitted.
 
 ## 7. Network Port Verification
 
-Used Nmap to verify the status of the configured ports.
-
-| Port | Service | Status |
-|---|---|---|
-| 22 | SSH | Open |
-| 80 | HTTP | Open |
-| 443 | HTTPS | Closed |
-
 Port 443 is allowed by the firewall, but no HTTPS
 service was confirmed to be listening on it.
 
 ![Port Scan Results](s5.png)
-
-## Troubleshooting
-
-During the lab, I resolved several issues related to:
-
-- User creation and group membership.
-- SSH key ownership and file permissions.
-- Connecting through the correct server IP address.
-- Installing and using Nmap.
-- Understanding the difference between an SSH
-  passphrase and a Linux user password.
 
 ## Results
 
@@ -130,8 +106,3 @@ During the lab, I resolved several issues related to:
 - [x] Verified the status of ports 22, 80, and 443.
 - [ ] Completed a full TCP port scan.
 
-## Conclusion
-
-This lab provided practical experience in Linux user
-administration, SSH security, firewall configuration,
-network verification, and troubleshooting.
